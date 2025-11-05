@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contatos</title>
+
+    <script src="https://kit.fontawesome.com/281b7e34a0.js" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="assets/CSS/contato.css">
+</head>
+<body>
+    
+
+    <header class="cabecalho">
+        <nav class="nav-menu">
+            
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="conteudo.html">Conteúdo</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="contato.html">Contato</a></li>
+        </nav>
+    </header>    
+
+
+    <div id="form">
+        <form action="https://formspree.io/f/xqagvonl" method="post" onsubmit="enviar()">
+            <h2 class="titulo">Contato</h2>
+
+            <label for="nome" class="corLabel"><b>Nome</b></label>
+            <div class="input">
+                <i class="fa-solid fa-user"></i>
+                <input id="nome" type="text" placeholder="Nome:" name="nome">
+            </div>
+
+            <label for="email" class="corLabel"><b>Email</b></label>
+            <div class="input">
+                <i class="fa-solid fa-envelope"></i>
+                <input id="email" type="email" placeholder="Email:" name="email">
+            </div>
+
+            <label for="mensagem" class="corLabel"><b>Mensagem</b></label>
+            <div class="input">
+                <i class="fa-solid fa-face-smile"></i>
+                <input id="mensagem" type="text" placeholder="Mensagem:" name="mensagem">
+            </div>
+
+            <div id="botao">
+                <button type="submit" value="Enviar"">Enviar</button>
+            </div>
+        </form>
+    </div>
+    
+
+    <script src="assets/JS/contato.js"></script>
+</body>
+</html>
